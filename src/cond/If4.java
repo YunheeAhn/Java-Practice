@@ -1,0 +1,22 @@
+package cond;
+
+// else if 문 2
+public class If4 {
+    public static void main(String[] args) {
+        int age = 14;
+
+        if (age <= 7) {
+            System.out.println("미취학 아동 입니다.");
+        } else if (age <= 13) {
+            System.out.println("초등학생 입니다");
+        } else if (age <= 16) {
+            System.out.println("중학생 입니다");
+        } else if (age <= 19) {
+            System.out.println("고등학생 입니다");
+        } else {
+            System.out.println("성인 입니다.");
+        }
+
+        // 맞는 특정 조건 1개만 실행, if 문 종료
+    }
+}
